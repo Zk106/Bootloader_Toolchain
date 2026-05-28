@@ -1,0 +1,26 @@
+# Qt build artifacts
+Makefile*
+*.o
+*.pro.user
+moc_*.cpp
+qrc_*.cpp
+.qmake.stash
+release/
+debug/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build output
+*.exe
+*.hex
+*.bin
+*.map
+*.lst
